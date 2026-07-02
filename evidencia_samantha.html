@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Evidencia de Maqueta Virtual - Samantha Ortiz Ponce</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 40px;
+    background: #FFFBF1;
+    color: #20241F;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .container {
+    max-width: 1000px;
+    width: 100%;
+  }
+  h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 32px;
+    color: #173B2C;
+    margin-bottom: 12px;
+  }
+  .presentation {
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #fff;
+    border-left: 6px solid #2F6B45;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  }
+  .presentation p { margin: 0 0 12px 0; }
+  .presentation p:last-child { margin: 0; font-weight: 600; color: #173B2C; }
+  
+  /* Static Scene Recreation */
+  .scene-wrap {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border-radius: 18px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 14px 40px -14px rgba(0,0,0,0.3);
+    background: linear-gradient(90deg, #173B2C 0%, #2F6B45 46%, #EDE6D6 46%, #EDE6D6 54%, #26292E 54%, #141414 100%);
+  }
+  .texture-left {
+    position: absolute; left: 0; top: 0; bottom: 0; width: 54%;
+    background: url('https://i.ibb.co/TDc7q1J4/fondo-verde.jpg') center/cover;
+    mask-image: linear-gradient(to right, black 85%, transparent 100%);
+    -webkit-mask-image: linear-gradient(to right, black 85%, transparent 100%);
+  }
+  .texture-right {
+    position: absolute; right: 0; top: 0; bottom: 0; width: 46%;
+    background: url('https://i.ibb.co/WpjLmFhY/fondo-desierto.jpg') center/cover;
+  }
+  
+  /* Simulated Stations */
+  .station-dot {
+    position: absolute;
+    width: 16px; height: 16px;
+    background: #fff; border: 3px solid #333;
+    border-radius: 50%;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+  }
+  .station-tag {
+    position: absolute;
+    background: #FFFBF1;
+    border-radius: 6px;
+    padding: 4px 8px;
+    font-size: 11px;
+    font-weight: bold;
+    transform: translate(-50%, -150%);
+    white-space: nowrap;
+    border: 1px solid #ccc;
+  }
+  
+  @media print {
+    body { padding: 0; background: #fff; }
+    .presentation { box-shadow: none; border: 1px solid #eee; border-left: 6px solid #2F6B45; }
+    .scene-wrap { border: 2px solid #ddd; box-shadow: none; }
+    @page { size: landscape; margin: 1cm; }
+    .print-btn { display: none !important; }
+  }
+  
+  .print-btn {
+    margin-top: 30px;
+    padding: 14px 28px;
+    font-size: 18px;
+    font-family: 'Fredoka', sans-serif;
+    background: #2F6B45;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(47,107,69,0.4);
+  }
+  .print-btn:hover { filter: brightness(1.1); }
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>Evidencia: Recursos de la Tierra</h1>
+    
+    <div class="presentation">
+      <p>Esta es mi maqueta virtual que consiste en un recorrido por un ecosistema interactivo por los diferentes recursos renovables y no renovables.</p>
+      <p>A la izquierda se representan fuentes de energía sustentables en un ecosistema vivo, y a la derecha métodos de extracción de recursos fósiles y minerales en zonas áridas.</p>
+      <p>Mi nombre es Samantha Ortiz Ponce.</p>
+    </div>
+
+    <div class="scene-wrap">
+      <div class="texture-left"></div>
+      <div class="texture-right"></div>
+      
+      <!-- Renewable -->
+      <div class="station-dot" style="left:13%; top:42%;"></div>
+      <div class="station-tag" style="left:13%; top:42%;">Energía Solar</div>
+      
+      <div class="station-dot" style="left:38%; top:38%;"></div>
+      <div class="station-tag" style="left:38%; top:38%;">Bosque</div>
+      
+      <div class="station-dot" style="left:26%; top:16%;"></div>
+      <div class="station-tag" style="left:26%; top:16%;">Turbina Eólica</div>
+      
+      <div class="station-dot" style="left:42%; top:72%;"></div>
+      <div class="station-tag" style="left:42%; top:72%;">Río</div>
+      
+      <div class="station-dot" style="left:11%; top:78%;"></div>
+      <div class="station-tag" style="left:11%; top:78%;">Energía Geotérmica</div>
+
+      <!-- Non-renewable -->
+      <div class="station-dot" style="left:60%; top:12%;"></div>
+      <div class="station-tag" style="left:60%; top:12%;">Petróleo</div>
+      
+      <div class="station-dot" style="left:74%; top:12%;"></div>
+      <div class="station-tag" style="left:74%; top:12%;">Minerales Raros</div>
+      
+      <div class="station-dot" style="left:88%; top:44%;"></div>
+      <div class="station-tag" style="left:88%; top:44%;">Gas Natural</div>
+      
+      <div class="station-dot" style="left:79%; top:60%;"></div>
+      <div class="station-tag" style="left:79%; top:60%;">Comb. nucleares</div>
+      
+      <div class="station-dot" style="left:62%; top:82%;"></div>
+      <div class="station-tag" style="left:62%; top:82%;">Carbón</div>
+    </div>
+    
+    <center>
+      <button class="print-btn" onclick="window.print()">📥 Guardar como PDF</button>
+    </center>
+  </div>
+</body>
+</html>
